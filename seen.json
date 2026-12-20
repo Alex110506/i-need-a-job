@@ -1,14 +1,5 @@
 {
-  "broken": [
-    "Accenture",
-    "Atos",
-    "DRÄXLMAIER",
-    "EY",
-    "Huf",
-    "NTT DATA",
-    "SAP (old site)",
-    "Schaeffler"
-  ],
+  "broken": [],
   "seen": {
     "ACI Worldwide": [
       "17608",
@@ -38,6 +29,7 @@
       "R00293228",
       "R00295620",
       "R00298206-1",
+      "R00299234-1",
       "R00307507",
       "R00317176",
       "R00317447",
